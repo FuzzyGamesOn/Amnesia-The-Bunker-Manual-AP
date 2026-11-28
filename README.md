@@ -1,7 +1,20 @@
-[Companion PopTracker pack can be found here](https://github.com/RBmans/poptracker-atb-manualAP)
+# Amnesia: The Bunker (Manual AP randomizer)
 
-# AmnesiaTheBunkerManualAP
-Implementation of Amnesia The Bunker into Archipelago Manual (FOR USE WITH THE **UNSTABLE CLIENT**)
+This project is a fork of RBman's "Amnesia: The Bunker" randomizer implementation for use with Manual for Archipelago. (Manual for Archipelago is an "honor system" randomizer where the player uses the client to "manually" keep track of their items and click buttons to send their locations as part of a multiworld randomizer.)
+
+## Resources
+
+- [Companion PopTracker pack can be found here](https://github.com/RBmans/poptracker-atb-manualAP)
+
+## Support
+
+I don't plan to provide any support for this. Just wanted it updated to the recent stable Manual as of time of writing so I could play it. 
+
+Would love if someone came along to maintain it from here.
+
+## Game Details
+
+(The below is a direct copy-paste from RBMan's original repo, unmodified.)
 
 **Game:** Amnesia: The Bunker
 

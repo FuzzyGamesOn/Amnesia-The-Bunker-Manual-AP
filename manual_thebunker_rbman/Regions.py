@@ -1,9 +1,10 @@
-from BaseClasses import Entrance, MultiWorld, Region
-from .Helpers import is_category_enabled, is_location_enabled
+from BaseClasses import Entrance, MultiWorld, Region, ItemClassification
+from .Helpers import is_category_enabled, is_location_enabled, is_event_enabled
 from .Data import region_table
-from .Locations import ManualLocation
+from .Locations import ManualLocation, location_name_to_location
+from .Items import ManualItem
 from worlds.AutoWorld import World
-from .hooks.Regions import before_region_table_processed
+
 
 if not region_table:
     region_table = {}
@@ -19,7 +20,6 @@ regionMap["Manual"] = {
     "connects_to": starting_regions
 }
 
-regionMap = before_region_table_processed(regionMap)
 
 def create_regions(world: World, multiworld: MultiWorld, player: int):
     # Create regions and assign locations to each region
@@ -61,6 +61,8 @@ def create_region(world: World, multiworld: MultiWorld, player: int, name: str, 
         for location in locations:
             loc_id = world.location_name_to_id.get(location, 0)
             locationObj = ManualLocation(player, location, loc_id, ret)
+            if location_name_to_location[location].get('prehint'):
+                world.options.start_location_hints.value.add(location)
             ret.locations.append(locationObj)
     if exits:
         for exit in exits:
@@ -69,3 +71,13 @@ def create_region(world: World, multiworld: MultiWorld, player: int, name: str, 
 
 def getConnectionName(entranceName: str, exitName: str):
     return entranceName + "To" + exitName
+
+def create_events(world: World, multiworld: MultiWorld, player: int):
+    for name, event in world.event_name_to_event.items():
+        if not is_event_enabled(multiworld, player, event):
+            continue
+        region = multiworld.get_region(event.get("region", "Manual"), player)
+        item = ManualItem(event["name"], ItemClassification.progression, None, player=player)
+        location = ManualLocation(player, name, None, region)
+        region.locations.append(location)
+        location.place_locked_item(item)

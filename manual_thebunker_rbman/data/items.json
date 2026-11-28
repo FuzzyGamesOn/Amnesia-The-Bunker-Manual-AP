@@ -1,211 +1,309 @@
-[
-    { 
-        "name": "Flashlight", 
-        "category": ["Key Items"],
-        "progression": true 
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+      "name": "Flashlight",
+      "category": [
+        "Key Items"
+      ],
+      "count": 1,
+      "progression": true
     },
-	
-   { 
-        "name": "Cutters", 
-        "category": ["Key Items"],
-        "progression": true 
+    {
+      "name": "Cutters",
+      "category": [
+        "Key Items"
+      ],
+      "count": 1,
+      "progression": true
     },
-	
-   { 
-        "name": "Dynamite", 
-        "category": ["Key Items"],
-        "progression_skip_balancing": true 
+    {
+      "name": "Dynamite",
+      "category": [
+        "Key Items"
+      ],
+      "count": 1,
+      "progression_skip_balancing": true
     },
-	
-   { 
-        "name": "Detonator Handle", 
-        "category": ["Key Items"],
-        "progression_skip_balancing": true 
+    {
+      "name": "Detonator Handle",
+      "category": [
+        "Key Items"
+      ],
+      "count": 1,
+      "progression_skip_balancing": true
     },
-	
-   { 
-        "name": "Gun", 
-        "category": ["Weapon"],
-        "progression": true 
+    {
+      "name": "Gun",
+      "category": [
+        "Weapon"
+      ],
+      "count": 1,
+      "progression": true
     },
-	
-   { 
-        "name": "Wrench", 
-        "category": ["Key Items"],
-        "progression": true 
+    {
+      "name": "Wrench",
+      "category": [
+        "Key Items"
+      ],
+      "count": 1,
+      "progression": true
     },
-	
-   { 
-        "name": "Lockdown Wheel", 
-        "category": ["Key Items"],
-        "progression": true 
+    {
+      "name": "Lockdown Wheel",
+      "category": [
+        "Key Items"
+      ],
+      "count": 1,
+      "progression": true
     },
-	
-   { 
-        "name": "Communications Key", 
-        "category": ["Key Items"],
-        "progression": true 
+    {
+      "name": "Communications Key",
+      "category": [
+        "Key Items"
+      ],
+      "count": 1,
+      "progression": true
     },
-		
-   { 
-        "name": "Pillbox Key", 
-        "category": ["Key Items"],
-        "useful": true 
+    {
+      "name": "Pillbox Key",
+      "category": [
+        "Key Items"
+      ],
+      "count": 1,
+      "useful": true
     },
-	
-   { 
-        "name": "Shotgun", 
-        "category": ["Weapon"],
-        "progression": true 
+    {
+      "name": "Shotgun",
+      "category": [
+        "Weapon"
+      ],
+      "count": 1,
+      "progression": true
     },
-	
-   { 
-        "name": "Gas Mask", 
-        "category": ["Key Items"],
-        "progression": true 
+    {
+      "name": "Gas Mask",
+      "category": [
+        "Key Items"
+      ],
+      "count": 1,
+      "progression": true
     },
-	
-   { 
-        "name": "Lighter", 
-        "category": ["Key Items"],
-        "progression": true 
+    {
+      "name": "Lighter",
+      "category": [
+        "Key Items"
+      ],
+      "count": 1,
+      "progression": true
     },
-	
-   { 
-        "name": "Pocket Bag", 
-        "category": ["Management"],
-        "useful": true,
-		"count": 7
+    {
+      "name": "Pocket Bag",
+      "category": [
+        "Management"
+      ],
+      "count": 7,
+      "useful": true
     },
-	
-   { 
-        "name": "Pocket Watch", 
-        "category": ["Management"],
-        "useful": true 
+    {
+      "name": "Pocket Watch",
+      "category": [
+        "Management"
+      ],
+      "count": 1,
+      "useful": true
     },
-	
-	
-   { 
-        "name": "Grenade", 
-        "category": ["Consumables"],
-        "progression": true 
+    {
+      "name": "Grenade",
+      "category": [
+        "Consumables"
+      ],
+      "count": 1,
+      "progression": true
     },
-	
-   { 
-        "name": "Gas Grenade", 
-        "category": ["Consumables"],
-        "progression": true 
+    {
+      "name": "Gas Grenade",
+      "category": [
+        "Consumables"
+      ],
+      "count": 1,
+      "progression": true
     },
-   { 
-        "name": "Torch", 
-        "category": ["Consumables"],
-        "progression": true 
+    {
+      "name": "Torch",
+      "category": [
+        "Consumables"
+      ],
+      "count": 1,
+      "progression": true
     },
-   { 
-        "name": "Flare", 
-        "category": ["Consumables"],
-        "progression": true 
+    {
+      "name": "Flare",
+      "category": [
+        "Consumables"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Friloux", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Friloux",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Arsenal", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Arsenal",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Stafford", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Stafford",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Bardin", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Bardin",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Fortin", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Fortin",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Clement", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Clement",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Auclair", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Auclair",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Travers", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Travers",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-	{ 
-        "name": "Code - Lambert", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Lambert",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Delisle", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Delisle",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Giraud", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Giraud",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Laval", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Laval",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-    { 
-        "name": "Code - Boucher", 
-        "category": ["Codes"],
-        "progression": true 
+    {
+      "name": "Code - Boucher",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "progression": true
     },
-	{ 
-        "name": "Empty Bottle", 
-        "category": ["Consumables"]
+    {
+      "name": "Empty Bottle",
+      "category": [
+        "Consumables"
+      ],
+      "count": 1,
+      "useful": true
     },
-	{ 
-        "name": "Petrol Bomb", 
-        "category": ["Consumables"],
-        "progression": true 
+    {
+      "name": "Petrol Bomb",
+      "category": [
+        "Consumables"
+      ],
+      "count": 1,
+      "progression": true
     },
-	{ 
-        "name": "Fuel Bottle", 
-        "category": ["Consumables"],
-        "useful": true 
+    {
+      "name": "Fuel Bottle",
+      "category": [
+        "Consumables"
+      ],
+      "count": 1,
+      "useful": true
     },
-	{ 
-        "name": "Code - Milliard", 
-        "category": ["Codes"],
-        "useful": true 
+    {
+      "name": "Code - Milliard",
+      "category": [
+        "Codes"
+      ],
+      "count": 1,
+      "useful": true
     },
-	{ 
-        "name": "No Sprint for 5 Minutes", 
-        "category": ["Traps"],
-        "trap": true, 
-		"count": 3
+    {
+      "name": "No Sprint for 5 Minutes",
+      "category": [
+        "Traps"
+      ],
+      "count": 3,
+      "trap": true
     },
-	{ 
-        "name": "Charge Flashlight Constantly for 30 Seconds", 
-        "category": ["Traps"],
-        "trap": true, 
-		"count": 3
+    {
+      "name": "Charge Flashlight Constantly for 30 Seconds",
+      "category": [
+        "Traps"
+      ],
+      "count": 3,
+      "trap": true
     },
-	{ 
-        "name": "No Shooting for 5 Minutes", 
-        "category": ["Traps"],
-        "trap": true, 
-		"count": 3
+    {
+      "name": "No Shooting for 5 Minutes",
+      "category": [
+        "Traps"
+      ],
+      "count": 3,
+      "trap": true
     }
-]
+  ]
+}

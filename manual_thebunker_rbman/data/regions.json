@@ -1,41 +1,55 @@
 {
-	"Central Bunker": {
-		"connects_to": ["Officer Quarters", "Soldier Quarters", "Arsenal", "Arena"],
-		"starting": true
-	},
-	
-    "Officer Quarters": {
-		"requires": ["Code - Friloux"],
-        "connects_to": ["Central Bunker", "Maintenance"]
-    },
-	
-	"Arsenal": {
-		"requires": ["Code - Friloux", "Lockdown Wheel"],
-		"connects_to": ["Central Bunker", "Roman Tunnels"]
-	},
-	
-	"Maintenance": {
-		"requires": ["Code - Friloux", "Lockdown Wheel"],
-		"connects_to": ["Officer Quarters"]
-	},
-	
-	"Prison": {
-		"requires": ["Code - Friloux", "Lockdown Wheel"],
-		"connects_to": ["Central Bunker"]
-	},
-	
-	"Soldier Quarters": {
-		"requires": ["Code - Friloux", "Lockdown Wheel"],
-		"connects_to": ["Central Bunker"]
-	},
-	
-	"Roman Tunnels": {
-		"requires": ["Code - Friloux", "Lockdown Wheel", "Cutters"],
-		"connects_to": ["Arsenal"]
-	},
-	
-	"Arena": {
-		"requires": ["Code - Friloux", "Detonator Handle", "Dynamite"]
-	}
-	
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+  "Central Bunker": {
+    "connects_to": [
+      "Officer Quarters",
+      "Soldier Quarters",
+      "Arsenal",
+      "Arena"
+    ],
+    "starting": true,
+    "requires": ""
+  },
+  "Officer Quarters": {
+    "requires": "|Code - Friloux|",
+    "connects_to": [
+      "Central Bunker",
+      "Maintenance"
+    ]
+  },
+  "Arsenal": {
+    "requires": "|Code - Friloux| AND |Lockdown Wheel|",
+    "connects_to": [
+      "Central Bunker",
+      "Roman Tunnels"
+    ]
+  },
+  "Maintenance": {
+    "requires": "|Code - Friloux| AND |Lockdown Wheel|",
+    "connects_to": [
+      "Officer Quarters"
+    ]
+  },
+  "Prison": {
+    "requires": "|Code - Friloux| AND |Lockdown Wheel|",
+    "connects_to": [
+      "Central Bunker"
+    ]
+  },
+  "Soldier Quarters": {
+    "requires": "|Code - Friloux| AND |Lockdown Wheel|",
+    "connects_to": [
+      "Central Bunker"
+    ]
+  },
+  "Roman Tunnels": {
+    "requires": "|Code - Friloux| AND |Lockdown Wheel| AND |Cutters|",
+    "connects_to": [
+      "Arsenal"
+    ]
+  },
+  "Arena": {
+    "requires": "|Code - Friloux| AND |Detonator Handle| AND |Dynamite|",
+    "connects_to": []
+  }
 }
