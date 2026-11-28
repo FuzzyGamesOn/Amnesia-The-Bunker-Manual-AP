@@ -26,6 +26,7 @@ Would love if someone came along to maintain it from here. If you're interested,
 4. Put the `.yaml` in your Archipelago install's `Players` folder, and change the player name in the YAML.
 5. Generate your multiworld and start the multiworld as you would with any other Archipelago game.
 6. Use the Manual client as described in the Manual for Archipelago documentation.
+7. Install the Manual AP Companion Add-On for A:tB as linked in the Game Details below.
 
 ## Game Details
 
