@@ -18,6 +18,15 @@ Would love if someone came along to maintain it from here. If you're interested,
 
 - Dynamite is always placed at its vanilla location to encourage more interesting logic.
 
+## How to Play
+
+1. Go to the [latest release on the Releases page](https://github.com/FuzzyGamesOn/Amnesia-The-Bunker-Manual-AP/releases/latest).
+2. Under Assets, click the `.apworld` and `.yaml` files to download them.
+3. Put the `.apworld` in your Archipelago install's `custom_worlds` folder.
+4. Put the `.yaml` in your Archipelago install's `Players` folder, and change the player name in the YAML.
+5. Generate your multiworld and start the multiworld as you would with any other Archipelago game.
+6. Use the Manual client as described in the Manual for Archipelago documentation.
+
 ## Game Details
 
 _(The below is a direct copy-paste from RBMan's original repo, unmodified.)_
