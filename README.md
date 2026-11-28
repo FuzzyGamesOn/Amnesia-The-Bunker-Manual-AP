@@ -12,7 +12,7 @@ This project is a fork of RBman's "Amnesia: The Bunker" randomizer implementatio
 
 I don't plan to provide any support for this. Just wanted it updated to the recent stable Manual as of time of writing so I could play it. 
 
-Would love if someone came along to maintain it from here. If you're interested, comment in the [game thread in the Manual server](https://discord.com/channels/1097532591650910289/1140535625188126751)
+Would love if someone came along to maintain it from here. If you're interested, comment in the [game thread in the Manual server](https://discord.com/channels/1097532591650910289/1140535625188126751)!
 
 ## What You Should Know
 
