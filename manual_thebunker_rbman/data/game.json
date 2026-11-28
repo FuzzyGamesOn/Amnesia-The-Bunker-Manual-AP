@@ -2,7 +2,7 @@
   "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
   "game": "AmnesiaTheBunker",
   "creator": "Fuzzy",
-  "_comment": "Original creator was RBMan. All I changed was updating to latest Manual and tweaking the game name.",
+  "_comment": "Original creator was RBMan. All I changed was updating to latest Manual, tweaking game name, fixing some settings, and slight logic adjustments.",
   "filler_item_name": "1 Bullet",
   "starting_items": []
 }

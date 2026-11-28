@@ -4,6 +4,7 @@
     "connects_to": [
       "Officer Quarters",
       "Soldier Quarters",
+      "Prison",
       "Arsenal",
       "Arena"
     ],
@@ -13,43 +14,28 @@
   "Officer Quarters": {
     "requires": "|Code - Friloux|",
     "connects_to": [
-      "Central Bunker",
       "Maintenance"
     ]
   },
   "Arsenal": {
     "requires": "|Code - Friloux| AND |Lockdown Wheel|",
     "connects_to": [
-      "Central Bunker",
       "Roman Tunnels"
     ]
   },
   "Maintenance": {
-    "requires": "|Code - Friloux| AND |Lockdown Wheel|",
-    "connects_to": [
-      "Officer Quarters"
-    ]
+    "requires": "|Code - Friloux| AND |Lockdown Wheel|"
   },
   "Prison": {
-    "requires": "|Code - Friloux| AND |Lockdown Wheel|",
-    "connects_to": [
-      "Central Bunker"
-    ]
+    "requires": "|Code - Friloux| AND |Lockdown Wheel|"
   },
   "Soldier Quarters": {
-    "requires": "|Code - Friloux| AND |Lockdown Wheel|",
-    "connects_to": [
-      "Central Bunker"
-    ]
+    "requires": "|Code - Friloux| AND |Lockdown Wheel|"
   },
   "Roman Tunnels": {
-    "requires": "|Code - Friloux| AND |Lockdown Wheel| AND |Cutters|",
-    "connects_to": [
-      "Arsenal"
-    ]
+    "requires": "|Code - Friloux| AND |Lockdown Wheel| AND |Cutters|"
   },
   "Arena": {
-    "requires": "|Code - Friloux| AND |Detonator Handle| AND |Dynamite|",
-    "connects_to": []
+    "requires": "|Code - Friloux| AND |Detonator Handle| AND |Dynamite|"
   }
 }

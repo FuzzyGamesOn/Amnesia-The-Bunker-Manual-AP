@@ -23,7 +23,7 @@
         "Key Items"
       ],
       "count": 1,
-      "progression_skip_balancing": true
+      "progression": true
     },
     {
       "name": "Detonator Handle",

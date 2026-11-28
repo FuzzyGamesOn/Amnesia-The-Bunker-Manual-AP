@@ -23,7 +23,8 @@
       "category": [
         "Arsenal"
       ],
-      "requires": "|Code - Arsenal|"
+      "requires": "|Code - Arsenal|",
+      "place_item": ["Dynamite"]
     },
     {
       "name": "Rabbit Toy",

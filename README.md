@@ -14,6 +14,10 @@ I don't plan to provide any support for this. Just wanted it updated to the rece
 
 Would love if someone came along to maintain it from here. If you're interested, comment in the [game thread in the Manual server](https://discord.com/channels/1097532591650910289/1140535625188126751)
 
+## What You Should Know
+
+- Dynamite is always placed at its vanilla location to encourage more interesting logic.
+
 ## Game Details
 
 _(The below is a direct copy-paste from RBMan's original repo, unmodified.)_
